@@ -1,0 +1,10 @@
+El uso responsable de la información en internet está muy relacionado con la participación ciudadana, 
+ya que cuando las personas comparten información verificada ayudan a construir una sociedad más informada.
+Esto permite tomar mejores decisiones y evitar la desinformación.
+Además, herramientas como Git ayudan a organizar el trabajo técnico,
+permitiendo que varias personas colaboren de manera ordenada y transparente.
+Así como en la ciudadanía digital se busca actuar con responsabilidad,
+en el trabajo técnico también se necesita organización y claridad.
+Ambas cosas promueven la confianza entre las personas. En conjunto,
+el buen uso de la información y las herramientas digitales fortalece la comunicación,
+el trabajo en equipo y el desarrollo de proyectos de forma eficiente.
